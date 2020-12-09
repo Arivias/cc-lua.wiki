@@ -13,4 +13,5 @@ To get the locust-installer into your Computercraft computers, the mod maker was
 
 ### Run these:
 `pastebin get FxJiz8ev locust-installer.lua` will download the installer program to the computer block
+
 `locust-installer` runs the installer program
